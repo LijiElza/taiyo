@@ -8063,7 +8063,15 @@
                     "id" : "id_2017976706",
                     "itemId" : "LoyaltyCardCustomers_csv.EnrollmentDateOpening",
                     "itemLabel" : "Enrollment Date",
-                    "union" : { }
+                    "union" : { },
+                    "selection" : [ {
+                      "operation" : "order",
+                      "sort" : {
+                        "type" : "asc",
+                        "by" : "caption",
+                        "priority" : 1
+                      }
+                    } ]
                   } ]
                 } ]
               },
@@ -8636,6 +8644,233 @@
     } ]
   },
   "features" : {
+    "ContentStoreReferences" : [ {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Travel and transportation']/folder[@name='Data']/module[@name='NLA customer loyalty card summary']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FTravel%2Band%2Btransportation%2FData%2FNLA%2Bcustomer%2Bloyalty%2Bcard%2Bsummary"
+            },
+            "smarts_modules" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/i5BE5D6E552754BAD94E540F5EE9FA2A7/smarts_modules"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/objects/i5BE5D6E552754BAD94E540F5EE9FA2A7"
+            }
+          }
+        },
+        "id" : "i5BE5D6E552754BAD94E540F5EE9FA2A7",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/iDF53D0037D0140939135DB8AEC0DAFF7"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iDF53D0037D0140939135DB8AEC0DAFF7/items"
+              }
+            }
+          },
+          "id" : "iDF53D0037D0140939135DB8AEC0DAFF7",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i03592701EBCA4FD899FEE0824108AE89"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i03592701EBCA4FD899FEE0824108AE89/items"
+              }
+            }
+          },
+          "id" : "i03592701EBCA4FD899FEE0824108AE89",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i0410213EA0244EEFAACF722E70ED2F0D"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i0410213EA0244EEFAACF722E70ED2F0D/items"
+              }
+            }
+          },
+          "id" : "i0410213EA0244EEFAACF722E70ED2F0D",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iD70A89BE9F774EC5B60D79A2D326B752"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iD70A89BE9F774EC5B60D79A2D326B752/items"
+              }
+            }
+          },
+          "id" : "iD70A89BE9F774EC5B60D79A2D326B752",
+          "type" : "folder",
+          "defaultName" : "Travel and transportation"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iEB35B284EFEA49758B8E6549600E4D46"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iEB35B284EFEA49758B8E6549600E4D46/items"
+              }
+            }
+          },
+          "id" : "iEB35B284EFEA49758B8E6549600E4D46",
+          "type" : "folder",
+          "defaultName" : "Data"
+        } ],
+        "type" : "module",
+        "defaultName" : "NLA customer loyalty card summary"
+      } ],
+      "name" : {
+        "en-us" : "i5BE5D6E552754BAD94E540F5EE9FA2A7"
+      }
+    }, {
+      "objects" : [ {
+        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Travel and transportation']/folder[@name='Dashboards']/exploration[@name='Loyalty card year over year comparison']/module[@name='model0000016bf72476b8_00000001']",
+        "_meta" : {
+          "links" : {
+            "path" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FTravel%2Band%2Btransportation%2FDashboards%2FLoyalty%2Bcard%2Byear%2Bover%2Byear%2Bcomparison%2Fmodel0000016bf72476b8_00000001"
+            },
+            "smarts_modules" : {
+              "mimeType" : "application/json",
+              "url" : "/bi/v1/objects/iB19C7BF35A494673BD17B01292E5C098/smarts_modules"
+            },
+            "self" : {
+              "mimeType" : "application/vnd.ibm.bi.module+json",
+              "url" : "/bi/v1/objects/iB19C7BF35A494673BD17B01292E5C098"
+            }
+          }
+        },
+        "id" : "iB19C7BF35A494673BD17B01292E5C098",
+        "ancestors" : [ {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.content+json",
+                "url" : "/bi/v1/objects/iDF53D0037D0140939135DB8AEC0DAFF7"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iDF53D0037D0140939135DB8AEC0DAFF7/items"
+              }
+            }
+          },
+          "id" : "iDF53D0037D0140939135DB8AEC0DAFF7",
+          "type" : "content",
+          "defaultName" : "Team Content"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i03592701EBCA4FD899FEE0824108AE89"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i03592701EBCA4FD899FEE0824108AE89/items"
+              }
+            }
+          },
+          "id" : "i03592701EBCA4FD899FEE0824108AE89",
+          "type" : "folder",
+          "defaultName" : "Samples"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i0410213EA0244EEFAACF722E70ED2F0D"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i0410213EA0244EEFAACF722E70ED2F0D/items"
+              }
+            }
+          },
+          "id" : "i0410213EA0244EEFAACF722E70ED2F0D",
+          "type" : "folder",
+          "defaultName" : "By industry"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/iD70A89BE9F774EC5B60D79A2D326B752"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/iD70A89BE9F774EC5B60D79A2D326B752/items"
+              }
+            }
+          },
+          "id" : "iD70A89BE9F774EC5B60D79A2D326B752",
+          "type" : "folder",
+          "defaultName" : "Travel and transportation"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.folder+json",
+                "url" : "/bi/v1/objects/i3AFB9DAA5A5544A38CB1F6D8D06C4AD7"
+              },
+              "items" : {
+                "mimeType" : "application/json",
+                "url" : "/bi/v1/objects/i3AFB9DAA5A5544A38CB1F6D8D06C4AD7/items"
+              }
+            }
+          },
+          "id" : "i3AFB9DAA5A5544A38CB1F6D8D06C4AD7",
+          "type" : "folder",
+          "defaultName" : "Dashboards"
+        }, {
+          "_meta" : {
+            "links" : {
+              "self" : {
+                "mimeType" : "application/vnd.ibm.bi.exploration+json",
+                "url" : "/bi/v1/objects/i17375DB296954EF1BBB4C5229D76B96E"
+              }
+            }
+          },
+          "id" : "i17375DB296954EF1BBB4C5229D76B96E",
+          "type" : "exploration",
+          "defaultName" : "Loyalty card year over year comparison"
+        } ],
+        "type" : "module",
+        "defaultName" : "model0000016bf72476b8_00000001"
+      } ],
+      "name" : {
+        "en-us" : "iB19C7BF35A494673BD17B01292E5C098"
+      }
+    } ],
     "Parameters" : {
       "params" : { }
     },
@@ -8716,7 +8951,7 @@
       "dataStoreDefinitions" : [ {
         "isEnabled" : true,
         "instanceNumber" : 1,
-        "id" : "id_524750235",
+        "id" : "id190084840",
         "dataSourceId" : "model0000016bd7d165c0_00000001",
         "columns" : [ {
           "columnId" : "CustomerLoyaltyCardSummary_csv.DollarCostPointsRedeemed",
@@ -8749,7 +8984,7 @@
       }, {
         "isEnabled" : true,
         "instanceNumber" : 2,
-        "id" : "id1928547643",
+        "id" : "id190084841",
         "dataSourceId" : "model0000016bd7d165c0_00000001",
         "columns" : [ {
           "columnId" : "CustomerLoyaltyCardSummary_csv.PointsRedeemed",
@@ -8786,7 +9021,7 @@
       }, {
         "isEnabled" : true,
         "instanceNumber" : 3,
-        "id" : "id_524750234",
+        "id" : "id_563613030",
         "dataSourceId" : "model0000016bd7d165c0_00000001",
         "columns" : [ {
           "columnId" : "LoyaltyCardSegmentationSummary_csv.Customer_Type",
@@ -8833,7 +9068,7 @@
       }, {
         "isEnabled" : true,
         "instanceNumber" : 4,
-        "id" : "id1928547612",
+        "id" : "id546544590",
         "dataSourceId" : "model0000016bd7d165c0_00000001",
         "columns" : [ {
           "columnId" : "LoyaltyCardSegmentationSummary_csv.Customer_Type",
@@ -8898,7 +9133,7 @@
     "WidgetBriefs" : {
       "briefVersion" : 0,
       "stamp" : {
-        "generatedAt" : "2026-12-18T08:19:18.128Z"
+        "generatedAt" : "2026-12-18T08:25:49.128Z"
       },
       "widgets" : [ {
         "widgetId" : "model0000016be233ebf6_00000000",
@@ -10797,6 +11032,9 @@
                                 "sortItem" : [ {
                                   "attr:refDataItem" : "id1488913282",
                                   "attr:sortOrder" : "descending"
+                                }, {
+                                  "attr:refDataItem" : "id_2017976706",
+                                  "attr:sortOrder" : "ascending"
                                 } ]
                               },
                               "groupBody" : {
@@ -11397,233 +11635,6 @@
           }
         } ]
       } ]
-    },
-    "ContentStoreReferences" : [ {
-      "objects" : [ {
-        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Travel and transportation']/folder[@name='Data']/module[@name='NLA customer loyalty card summary']",
-        "_meta" : {
-          "links" : {
-            "path" : {
-              "mimeType" : "application/vnd.ibm.bi.module+json",
-              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FTravel%2Band%2Btransportation%2FData%2FNLA%2Bcustomer%2Bloyalty%2Bcard%2Bsummary"
-            },
-            "smarts_modules" : {
-              "mimeType" : "application/json",
-              "url" : "/bi/v1/objects/i5BE5D6E552754BAD94E540F5EE9FA2A7/smarts_modules"
-            },
-            "self" : {
-              "mimeType" : "application/vnd.ibm.bi.module+json",
-              "url" : "/bi/v1/objects/i5BE5D6E552754BAD94E540F5EE9FA2A7"
-            }
-          }
-        },
-        "id" : "i5BE5D6E552754BAD94E540F5EE9FA2A7",
-        "ancestors" : [ {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.content+json",
-                "url" : "/bi/v1/objects/iDF53D0037D0140939135DB8AEC0DAFF7"
-              },
-              "items" : {
-                "mimeType" : "application/json",
-                "url" : "/bi/v1/objects/iDF53D0037D0140939135DB8AEC0DAFF7/items"
-              }
-            }
-          },
-          "id" : "iDF53D0037D0140939135DB8AEC0DAFF7",
-          "type" : "content",
-          "defaultName" : "Team Content"
-        }, {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.folder+json",
-                "url" : "/bi/v1/objects/i03592701EBCA4FD899FEE0824108AE89"
-              },
-              "items" : {
-                "mimeType" : "application/json",
-                "url" : "/bi/v1/objects/i03592701EBCA4FD899FEE0824108AE89/items"
-              }
-            }
-          },
-          "id" : "i03592701EBCA4FD899FEE0824108AE89",
-          "type" : "folder",
-          "defaultName" : "Samples"
-        }, {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.folder+json",
-                "url" : "/bi/v1/objects/i0410213EA0244EEFAACF722E70ED2F0D"
-              },
-              "items" : {
-                "mimeType" : "application/json",
-                "url" : "/bi/v1/objects/i0410213EA0244EEFAACF722E70ED2F0D/items"
-              }
-            }
-          },
-          "id" : "i0410213EA0244EEFAACF722E70ED2F0D",
-          "type" : "folder",
-          "defaultName" : "By industry"
-        }, {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.folder+json",
-                "url" : "/bi/v1/objects/iD70A89BE9F774EC5B60D79A2D326B752"
-              },
-              "items" : {
-                "mimeType" : "application/json",
-                "url" : "/bi/v1/objects/iD70A89BE9F774EC5B60D79A2D326B752/items"
-              }
-            }
-          },
-          "id" : "iD70A89BE9F774EC5B60D79A2D326B752",
-          "type" : "folder",
-          "defaultName" : "Travel and transportation"
-        }, {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.folder+json",
-                "url" : "/bi/v1/objects/iEB35B284EFEA49758B8E6549600E4D46"
-              },
-              "items" : {
-                "mimeType" : "application/json",
-                "url" : "/bi/v1/objects/iEB35B284EFEA49758B8E6549600E4D46/items"
-              }
-            }
-          },
-          "id" : "iEB35B284EFEA49758B8E6549600E4D46",
-          "type" : "folder",
-          "defaultName" : "Data"
-        } ],
-        "type" : "module",
-        "defaultName" : "NLA customer loyalty card summary"
-      } ],
-      "name" : {
-        "en-us" : "i5BE5D6E552754BAD94E540F5EE9FA2A7"
-      }
-    }, {
-      "objects" : [ {
-        "searchPath" : "/content/folder[@name='Samples']/folder[@name='By industry']/folder[@name='Travel and transportation']/folder[@name='Dashboards']/exploration[@name='Loyalty card year over year comparison']/module[@name='model0000016bf72476b8_00000001']",
-        "_meta" : {
-          "links" : {
-            "path" : {
-              "mimeType" : "application/vnd.ibm.bi.module+json",
-              "url" : "/bi/v1/path?path=.public_folders%2FSamples%2FBy%2Bindustry%2FTravel%2Band%2Btransportation%2FDashboards%2FLoyalty%2Bcard%2Byear%2Bover%2Byear%2Bcomparison%2Fmodel0000016bf72476b8_00000001"
-            },
-            "smarts_modules" : {
-              "mimeType" : "application/json",
-              "url" : "/bi/v1/objects/iB19C7BF35A494673BD17B01292E5C098/smarts_modules"
-            },
-            "self" : {
-              "mimeType" : "application/vnd.ibm.bi.module+json",
-              "url" : "/bi/v1/objects/iB19C7BF35A494673BD17B01292E5C098"
-            }
-          }
-        },
-        "id" : "iB19C7BF35A494673BD17B01292E5C098",
-        "ancestors" : [ {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.content+json",
-                "url" : "/bi/v1/objects/iDF53D0037D0140939135DB8AEC0DAFF7"
-              },
-              "items" : {
-                "mimeType" : "application/json",
-                "url" : "/bi/v1/objects/iDF53D0037D0140939135DB8AEC0DAFF7/items"
-              }
-            }
-          },
-          "id" : "iDF53D0037D0140939135DB8AEC0DAFF7",
-          "type" : "content",
-          "defaultName" : "Team Content"
-        }, {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.folder+json",
-                "url" : "/bi/v1/objects/i03592701EBCA4FD899FEE0824108AE89"
-              },
-              "items" : {
-                "mimeType" : "application/json",
-                "url" : "/bi/v1/objects/i03592701EBCA4FD899FEE0824108AE89/items"
-              }
-            }
-          },
-          "id" : "i03592701EBCA4FD899FEE0824108AE89",
-          "type" : "folder",
-          "defaultName" : "Samples"
-        }, {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.folder+json",
-                "url" : "/bi/v1/objects/i0410213EA0244EEFAACF722E70ED2F0D"
-              },
-              "items" : {
-                "mimeType" : "application/json",
-                "url" : "/bi/v1/objects/i0410213EA0244EEFAACF722E70ED2F0D/items"
-              }
-            }
-          },
-          "id" : "i0410213EA0244EEFAACF722E70ED2F0D",
-          "type" : "folder",
-          "defaultName" : "By industry"
-        }, {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.folder+json",
-                "url" : "/bi/v1/objects/iD70A89BE9F774EC5B60D79A2D326B752"
-              },
-              "items" : {
-                "mimeType" : "application/json",
-                "url" : "/bi/v1/objects/iD70A89BE9F774EC5B60D79A2D326B752/items"
-              }
-            }
-          },
-          "id" : "iD70A89BE9F774EC5B60D79A2D326B752",
-          "type" : "folder",
-          "defaultName" : "Travel and transportation"
-        }, {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.folder+json",
-                "url" : "/bi/v1/objects/i3AFB9DAA5A5544A38CB1F6D8D06C4AD7"
-              },
-              "items" : {
-                "mimeType" : "application/json",
-                "url" : "/bi/v1/objects/i3AFB9DAA5A5544A38CB1F6D8D06C4AD7/items"
-              }
-            }
-          },
-          "id" : "i3AFB9DAA5A5544A38CB1F6D8D06C4AD7",
-          "type" : "folder",
-          "defaultName" : "Dashboards"
-        }, {
-          "_meta" : {
-            "links" : {
-              "self" : {
-                "mimeType" : "application/vnd.ibm.bi.exploration+json",
-                "url" : "/bi/v1/objects/i17375DB296954EF1BBB4C5229D76B96E"
-              }
-            }
-          },
-          "id" : "i17375DB296954EF1BBB4C5229D76B96E",
-          "type" : "exploration",
-          "defaultName" : "Loyalty card year over year comparison"
-        } ],
-        "type" : "module",
-        "defaultName" : "model0000016bf72476b8_00000001"
-      } ],
-      "name" : {
-        "en-us" : "iB19C7BF35A494673BD17B01292E5C098"
-      }
-    } ]
+    }
   }
 }
